@@ -1,0 +1,4 @@
+- Email
+- IRC
+- Slack
+- Trello
